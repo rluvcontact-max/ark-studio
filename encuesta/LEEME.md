@@ -14,5 +14,5 @@ Puntos clave del archivo:
 
 - Mismo diseño, vendedores (`/en/?v=clave`) y preguntas. Solo cambia el texto visible.
 - Envía al mismo formulario `encuesta-app` y a `lead-encuesta` con los **valores en español** (cada opción es `[icono, valor, descripción, texto en inglés]`), para que el proceso de venta la lea igual.
-- Marca el idioma con `idioma = English` y con `[Encuesta en inglés]` al inicio de `comentarios`.
+- Marca el idioma con `[Encuesta en inglés]` al inicio de `comentarios`. También envía `idioma = English`, pero en la prueba del 21-dic-2026 Netlify no guardó ese campo: la marca confiable es la de `comentarios`.
 - El campo `idioma` está declarado en el formulario estático de `index.html` (español). Si cambias preguntas, opciones o `EQUIPO` ahí, cámbialas también aquí.
